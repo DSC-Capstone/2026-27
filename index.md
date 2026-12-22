@@ -15,7 +15,7 @@ nav_order: 1
 ** Note: This schedule is subject to change. We expect this schedule to stabilize by mid Oct for the Fall quarter and by mid-January for the Winter Quarter **
 
 
-<!--### Winter 2027 Schedule
+### Winter 2027 Schedule
 <table>
     <colgroup>
         <col style="width: 2%" />
@@ -30,11 +30,12 @@ nav_order: 1
     <tbody> 
          <tr>
             <td>1</td>
-            <td>Read the <a href="https://dsc-capstone.org/2026-27/syllabus"> Syllabus </a> and <a href="https://dsc-capstone.org/2026-27/assignments/projects/q2"> Quarter 2 Project</a> specifications.<br>Start attending mentor meetings. <br>✅ <b style="color:green">Submit</b> your first Weekly Participation Assignment as a group by <b>Sunday, January 11th</b>; make sure to submit a PDF to Gradescope and, as a one time step, to share your Google Doc with us. <br><br> <a href="https://drive.google.com/file/d/15Qw_NU3C8KAakA-sTa0JPksv5zQqQvTC/view?usp=sharing"> Link to presentation used in class on Friday, January 9th.</a></td>
+            <td>Read the <a href="https://dsc-capstone.org/2026-27/syllabus"> Syllabus </a> and <a href="https://dsc-capstone.org/2026-27/assignments/projects/q2"> Quarter 2 Project</a> specifications.<br>Start attending mentor meetings. <br>✅ <b style="color:green">Submit</b> your first Weekly Participation Assignment as a group by <b>Sunday, January 10th</b>; make sure to submit a PDF to Gradescope and, as a one time step, to share your Google Doc with us. <br><br> <a href="https://drive.google.com/file/d/15Qw_NU3C8KAakA-sTa0JPksv5zQqQvTC/view?usp=sharing"> Link to presentation of the opening class on Thursday, January 7th</a></td>
         </tr>
+        <!--
         <tr>
             <td>2</td>
-            <td>Work on project! Submit your weekly PA on Sunday, Jan 18th. <br><br> Submit the first of three Ethics and Society assignments on Gradescope <a href="https://www.gradescope.com/courses/1197992/assignments/7417495"> HERE </a></td>
+            <td>Work on project! Submit your weekly PA on Sunday, Jan 17th <br><br> Submit the first of three Ethics and Society assignments on Gradescope <a href="https://www.gradescope.com/courses/1197992/assignments/7417495"> HERE </a></td>
         </tr>
         <tr>
             <td> 3 </td>
@@ -68,9 +69,9 @@ nav_order: 1
             <td>10</td>
             <td>✅ <b style="color:green">Place</b> your Poster print order for printing with Triton Print. See Piazza for details. Its YOUR responsibility to order the printing and pick it up. </b>.<br>✅ <b style="color:green">Submit</b> your poster, report, code, website, and contribution statement by <b>Sunday, March 8th and attend the Showcase on March Friday, 13th</b></td>
         </tr> 
+        -->
     </tbody> 
 </table> 
--->
 
 
 ### Fall 2026 Schedule
